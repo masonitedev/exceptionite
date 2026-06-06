@@ -12,6 +12,6 @@ OPTIONS = {
     "handlers": {
         "context": True,
         "solutions": {"stackoverflow": False, "possible_solutions": True},
-        "recommendations": {"packages_updates": {"list": ["exceptionite"]}},
+        "recommendations": {"packages_updates": {"list": ["masonite-framework-exceptionite"]}},
     },
 }

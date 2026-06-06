@@ -1,10 +1,12 @@
 venv
+.venv
 **/__pycache__/*
 .vscode
 package.db
 .env
 dist/*
 src/exceptionite.egg-info
+src/masonite_framework_exceptionite.egg-info
 src/exceptionite/templates/*.js
 src/exceptionite/templates/*.css
 build/

@@ -25,7 +25,7 @@ class PackagesUpdates(Block):
             dist.metadata["Name"]: dist.version for dist in importlib.metadata.distributions()
         }
 
-        packages_to_check = self.options.get("list", ["exceptionite"])
+        packages_to_check = self.options.get("list", ["masonite-framework-exceptionite"])
         packages = {}
         if packages_to_check:
             for package_name in packages_to_check:

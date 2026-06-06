@@ -7,7 +7,7 @@
   </a>
   <img alt="GitHub Workflow Status" src="https://img.shields.io/github/actions/workflow/status/masonitedev/exceptionite/pythonapp.yml">
   <img src="https://img.shields.io/badge/python-3.7+-blue.svg" alt="Python Version">
-  <img alt="PyPI" src="https://img.shields.io/pypi/v/exceptionite">
+  <img alt="PyPI" src="https://img.shields.io/pypi/v/masonite-framework-exceptionite">
   <img alt="License" src="https://img.shields.io/github/license/masonitedev/exceptionite">
   <a href="https://github.com/psf/black"><img alt="Code style: black" src="https://img.shields.io/badge/code%20style-black-000000.svg"></a>
 </p>
@@ -29,8 +29,10 @@ or in your terminal:
 First install the package:
 
 ```bash
-pip install exceptionite
+pip install masonite-framework-exceptionite
 ```
+
+> **Note:** the import name remains `exceptionite`. Versions up to 3.0.0 were published as `exceptionite`.
 
 Then you can follow instruction for your use case:
 
@@ -89,7 +91,7 @@ Install the package if you haven't done so yet
 
 ```python
 # settings.py
-$ pip install exceptionite
+$ pip install masonite-framework-exceptionite
 ```
 
 Then simple set a default exception reporter to the exceptionite one. Be careful this reporter
@@ -123,7 +125,7 @@ Install the package if you haven't done so yet
 
 ```python
 # settings.py
-$ pip install exceptionite
+$ pip install masonite-framework-exceptionite
 ```
 
 Then simple set the REST default exception reporter to the exceptionite one:
