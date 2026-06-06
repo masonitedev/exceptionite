@@ -3,8 +3,8 @@ DEFAULT_OPTIONS = {
         "editor": "vscode",
         "search_url": "https://www.google.com/search?q=",
         "links": {
-            "doc": "https://docs.masoniteproject.com",
-            "repo": "https://github.com/MasoniteFramework/masonite",
+            "doc": "https://docs.masonite.dev",
+            "repo": "https://github.com/masonitedev/masonite",
         },
         "stack": {"offset": 8, "shorten": True},
         "hide_sensitive_data": True,
