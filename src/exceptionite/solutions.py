@@ -156,7 +156,7 @@ class IncorrectlyDefinedRoute:
         return r"named (?P<class>([\w]*)) has been found in"
 
     def documentation_link(self):
-        return "https://docs.masoniteproject.com/the-basics/routing#creating-a-route"
+        return "https://docs.masonite.dev/features/routing/#creating-a-route"
 
 
 class RouteNameNotFound:
@@ -170,7 +170,7 @@ class RouteNameNotFound:
         return r"Could not find route with the name \'(?P<name>([\w]*))\'"
 
     def documentation_link(self):
-        return "https://docs.masoniteproject.com/the-basics/routing#name"
+        return "https://docs.masonite.dev/features/routing/#name"
 
 
 class IncludedTemplateNotFound:
@@ -360,7 +360,7 @@ class ContainerKeyNotFoundServiceProvider:
         return r"key was not found in the container"
 
     def documentation_link(self):
-        return "https://docs.masoniteproject.com/architecture/service-providers#registering-the-service-provider"
+        return "https://docs.masonite.dev/architecture/service-providers/#registering-the-service-provider"
 
 
 class NotFound404:

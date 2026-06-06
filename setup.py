@@ -22,10 +22,11 @@ setup(
     long_description_content_type="text/markdown",
     include_package_data=True,
     # The project's main homepage.
-    url="https://github.com/masoniteframework/exceptionite",
+    url="https://github.com/masonitedev/exceptionite",
     # Author details
     author="The Masonite Community",
-    author_email="joe@masoniteproject.com",
+    maintainer="Eduardo Aguad",
+    maintainer_email="contact@masonite.dev",
     # Choose your license
     license="MIT license",
     # See https://pypi.python.org/pypi?%3Aaction=list_classifiers
